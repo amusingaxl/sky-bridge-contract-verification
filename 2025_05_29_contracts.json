@@ -1,0 +1,159 @@
+{
+  "mainnet": [
+    {
+      "address": "0x1196F688C585D3E5C895Ef8954FFB0dCDAfc566A",
+      "contract": "lib/op-token-bridge/src/Escrow.sol:Escrow",
+      "constructorArguments": []
+    },
+    {
+      "address": "0xDF0535a4C96c9Cd8921d8FeC92A7680b281681d2",
+      "contract": "lib/op-token-bridge/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0x8a925ccfd5f7f46332e2d719a916f8b4a643599f",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0x8A925ccFd5F7f46332E2D719A916f8b4a643599F",
+      "contract": "lib/op-token-bridge/src/L1TokenBridge.sol:L1TokenBridge",
+      "constructorArguments": [
+        "0xa13152006d0216fe4627a0d3b006087a6a55d752",
+        "0x9a3d64e386c18cb1d6d5179a9596a4b5736e98a6"
+      ]
+    },
+    {
+      "address": "0xb383070Cf9F4f01C3a2cfD0ef6da4BC057b429b7",
+      "contract": "lib/op-token-bridge/src/L1GovernanceRelay.sol:L1GovernanceRelay",
+      "constructorArguments": [
+        "0x3510a7f16f549ecd0ef018de0b3c2ad7c742990f",
+        "0x9a3d64e386c18cb1d6d5179a9596a4b5736e98a6"
+      ]
+    },
+    {
+      "address": "0x3d25B7d486caE1810374d37A48BCf0963c9B8057",
+      "contract": "lib/op-token-bridge/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0xa50adbad34c1e9786979bd44220f8fd46e43a6b0",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0xA50adBad34c1e9786979bD44220F8fd46e43A6B0",
+      "contract": "lib/op-token-bridge/src/L1TokenBridge.sol:L1TokenBridge",
+      "constructorArguments": [
+        "0x8f41dbf6b8498561ce1d73af16cd9c0d8ee20ba6",
+        "0x25ace71c97b33cc4729cf772ae268934f7ab5fa1"
+      ]
+    }
+  ],
+  "unichain": [
+    {
+      "address": "0xa13152006D0216Fe4627a0D3B006087A6a55D752",
+      "contract": "lib/op-token-bridge/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0xd78292C12707CF28E8EB7bf06fA774D1044C2dF5",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0xd78292C12707CF28E8EB7bf06fA774D1044C2dF5",
+      "contract": "lib/op-token-bridge/src/L2TokenBridge.sol:L2TokenBridge",
+      "constructorArguments": [
+        "0xDF0535a4C96c9Cd8921d8FeC92A7680b281681d2",
+        "0x4200000000000000000000000000000000000007"
+      ]
+    },
+    {
+      "address": "0x32760698c87834c02ED9AFF2d4FC3e16c029B936",
+      "contract": "lib/op-token-bridge/deploy/L2TokenBridgeSpell.sol:L2TokenBridgeSpell",
+      "constructorArguments": [
+        "0xa13152006D0216Fe4627a0D3B006087A6a55D752"
+      ]
+    },
+    {
+      "address": "0x3510a7F16F549EcD0Ef018DE0B3c2ad7c742990f",
+      "contract": "lib/op-token-bridge/src/L2GovernanceRelay.sol:L2GovernanceRelay",
+      "constructorArguments": [
+        "0xb383070Cf9F4f01C3a2cfD0ef6da4BC057b429b7",
+        "0x4200000000000000000000000000000000000007"
+      ]
+    },
+    {
+      "address": "0x7E10036Acc4B56d4dFCa3b77810356CE52313F9C",
+      "contract": "lib/usds/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0x8fb6EF2dA06a6957fC84C2C55bb195837fB7DBa9",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0x8fb6EF2dA06a6957fC84C2C55bb195837fB7DBa9",
+      "contract": "lib/usds/src/Usds.sol:Usds",
+      "constructorArguments": []
+    },
+    {
+      "address": "0xA06b10Db9F390990364A3984C04FaDf1c13691b5",
+      "contract": "lib/sdai/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0x15c2A564b987470FAFCaB0B036029532bd168E10",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0x15c2A564b987470FAFCaB0B036029532bd168E10",
+      "contract": "lib/sdai/src/l2/SUsds.sol:SUsds",
+      "constructorArguments": []
+    }
+  ],
+  "optimism": [
+    {
+      "address": "0x8F41DBF6b8498561Ce1d73AF16CD9C0d8eE20ba6",
+      "contract": "lib/op-token-bridge/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0xc2702c859016db756149716cc4d2b7d7a436cf04",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0xc2702C859016db756149716cc4d2B7D7A436CF04",
+      "contract": "lib/op-token-bridge/src/L2TokenBridge.sol:L2TokenBridge",
+      "constructorArguments": [
+        "0x3d25b7d486cae1810374d37a48bcf0963c9b8057",
+        "0x4200000000000000000000000000000000000007"
+      ]
+    },
+    {
+      "address": "0x99892216eD34e8FD924A1dBC758ceE61a9109409",
+      "contract": "lib/op-token-bridge/deploy/L2TokenBridgeSpell.sol:L2TokenBridgeSpell",
+      "constructorArguments": [
+        "0x8f41dbf6b8498561ce1d73af16cd9c0d8ee20ba6"
+      ]
+    },
+    {
+      "address": "0x4F13a96EC5C4Cf34e442b46Bbd98a0791F20edC3",
+      "contract": "lib/usds/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0x2a3541003b34f34833a82f194e4dc69a7a39b057",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0x2A3541003B34f34833a82F194e4dC69a7a39B057",
+      "contract": "lib/usds/src/Usds.sol:Usds",
+      "constructorArguments": []
+    },
+    {
+      "address": "0xb5B2dc7fd34C249F4be7fB1fCea07950784229e0",
+      "contract": "lib/sdai/lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy",
+      "constructorArguments": [
+        "0x6f0888dda6a5e35451d5be0fabb20171715788b3",
+        "0x8129fc1c00000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "address": "0x6f0888DDA6a5E35451D5bE0fABb20171715788B3",
+      "contract": "lib/sdai/src/l2/SUsds.sol:SUsds",
+      "constructorArguments": []
+    }
+  ]
+}

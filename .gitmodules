@@ -1,0 +1,14 @@
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "lib/op-token-bridge"]
+	path = lib/op-token-bridge
+	url = https://github.com/makerdao/op-token-bridge
+[submodule "lib/usds"]
+	path = lib/usds
+	url = https://github.com/makerdao/usds
+	branch = master
+[submodule "lib/sdai"]
+	path = lib/sdai
+	url = https://github.com/makerdao/sdai
+	branch = susds
